@@ -1,0 +1,1 @@
+Cute Shell is a lightweight command-line interface (CLI) shell implemented on Arduino microcontrollers, enabling interactive command execution and hardware control through a serial terminal interface.
